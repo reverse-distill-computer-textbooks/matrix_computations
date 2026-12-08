@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 223" width="650" height="223" role="img" aria-labelledby="ttl desc">
+<title id="ttl">One contribution to a product tile</title>
+<desc id="desc">A blue tile of A at row I and column T multiplied by a green tile of B at row T and column J contributes to orange tile C at row I and column J.</desc>
+<rect x="1" y="1" width="648" height="221" rx="15" fill="#f6f9fc" stroke="#b6cadd"/>
+<g fill="none" stroke="#536d87">
+<path d="M30 69h135v105H30zm45 0v105m45-105v105m-90-70h135m-135 35h135"/>
+<path d="M255 69h135v105H255zm45 0v105m45-105v105m-90-70h135m-135 35h135"/>
+<path d="M480 69h135v105H480zm45 0v105m45-105v105m-90-70h135m-135 35h135"/>
+</g>
+<rect x="120" y="104" width="45" height="35" fill="#a9d1ff" stroke="#3568a4"/>
+<rect x="300" y="139" width="45" height="35" fill="#b8e5c8" stroke="#448259"/>
+<rect x="525" y="104" width="45" height="35" fill="#ffd7a0" stroke="#a56b28"/>
+<g font-family="system-ui,sans-serif" font-size="17" fill="#19304a" text-anchor="middle">
+<text x="97" y="47">A[I,T]</text><text x="322" y="47">B[T,J]</text><text x="548" y="47">C[I,J]</text>
+<text x="210" y="128">×</text><text x="432" y="128">adds to →</text>
+<text x="325" y="201">Repeat for every tile T along the shared dimension.</text>
+</g>
+</svg>

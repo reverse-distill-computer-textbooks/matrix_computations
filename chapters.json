@@ -1,0 +1,77 @@
+[
+  {
+    "file": "chapters/reading-plan.md",
+    "title": "Reading plan",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Matrix Multiplication",
+    "part": "Fourth edition"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Matrix Analysis",
+    "part": "Fourth edition"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · General Linear Systems",
+    "part": "Fourth edition"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Special Linear Systems",
+    "part": "Fourth edition"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Orthogonalization and Least Squares",
+    "part": "Fourth edition"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Modified Least Squares Problems and Methods",
+    "part": "Fourth edition"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Unsymmetric Eigenvalue Problems",
+    "part": "Fourth edition"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Symmetric Eigenvalue Problems",
+    "part": "Fourth edition"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Functions of Matrices",
+    "part": "Fourth edition"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Large Sparse Eigenvalue Problems",
+    "part": "Fourth edition"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Large Sparse Linear System Problems",
+    "part": "Fourth edition"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Special Topics",
+    "part": "Fourth edition"
+  },
+  {
+    "file": "chapters/blocks-lab.md",
+    "title": "Lab · Blocked matrix multiplication",
+    "part": "Experiments"
+  },
+  {
+    "file": "chapters/pivot-lab.md",
+    "title": "Lab · Pivoted LU and the permutation you actually applied",
+    "part": "Experiments"
+  }
+]
